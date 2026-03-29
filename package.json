@@ -1,0 +1,17 @@
+{
+  "name": "git-hub-actions",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "mode index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6"
+  }
+}
